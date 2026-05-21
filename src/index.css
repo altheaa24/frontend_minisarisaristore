@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Ensure default browser baselines default to standard dark mode layout surfaces */
+html, body, #root {
+  background-color: #0a0a0a;
+  color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Custom aesthetic scrollbar styling for the inventory window cards */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f59e0b;
+}
